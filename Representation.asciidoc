@@ -177,7 +177,7 @@ To GlusterFs είναι ένα επεκτάσιμο, κατανεμημένο σ
 
 **Java : **
 
-image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/Java.png[width=300,height=300]
+image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/Java.png[width=600,height=300]
 
 **PHP : **
 
