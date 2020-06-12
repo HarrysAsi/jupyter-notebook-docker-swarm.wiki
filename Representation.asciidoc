@@ -4,6 +4,8 @@
 
 === Τμήμα H3
 
+=== https://hub.docker.com/repository/docker/xarhsasi/jupyter-notebook-kit[Docker Hub Image]
+
 image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/cloud.jpg[image]
 
 
