@@ -6,7 +6,7 @@
 
 === Τμήμα H3
 
-image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/cloud.jpg[width=500,height=400]
+image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/cloud.jpg[image]
 
 
 === Ομάδα : 
