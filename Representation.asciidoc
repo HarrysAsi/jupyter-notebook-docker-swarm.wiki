@@ -177,26 +177,26 @@ To GlusterFs είναι ένα επεκτάσιμο, κατανεμημένο σ
 
 **Java : **
 
-image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/Java.png[width=600,height=300]
+image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/Java.png[image]
 
 **PHP : **
 
-image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/php.png[width=400,height=400]
+image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/php.png[image]
 
 **Python 3 : **
 
-image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/python3.png[width=300,height=300]
+image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/python3.png[image]
 
-**Python 3.7 : **
+**Python 3.7 (Tensorflow): **
 
-image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/python%203.7.png[width=500,height=400]
+image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/python%203.7.png[image]
 
-image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/python%203.7.1.png[width=600,height=400]
+image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/python%203.7.1.png[image]
 
 **R :  **
 
-image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/R.png[width=500,height=400]
+image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/R.png[image]
 
 **NodeJS :**
 
-image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/Node.png[width=500,height=400]
+image:https://github.com/HarrysAsi/jupyter-notebook-docker-swarm/blob/master/github/images/Node.png[image]
